@@ -1,0 +1,19 @@
+{
+  "name": "soulenergy-ai",
+  "version": "1.0.0",
+  "description": "SoulEnergy AI – Energy Transition Simulator: Simulates energy/soul movement between dimensions with physics and spiritual agents.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  },
+  "author": "Jayaditya Malviya",
+  "license": "MIT"
+}

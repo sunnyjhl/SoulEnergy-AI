@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoulEnergy AI – Energy Transition Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cosmos">
+        <div class="stars"></div>
+        <div class="nebula"></div>
+        <header>
+            <h1>🌌 SoulEnergy AI</h1>
+            <p>Simulate Energy/Soul Transition Across Dimensions</p>
+        </header>
+        
+        <main>
+            <section class="input-section">
+                <label for="scenario">Life/Death Scenario:</label>
+                <textarea id="scenario" placeholder="e.g., 'A soul departs the physical body during death, seeking rebirth in a higher dimension.'"></textarea>
+                <button id="simulate">Initiate Transition</button>
+            </section>
+            
+            <section id="results" class="hidden">
+                <div class="explanations">
+                    <div class="physics"><h3>⚛️ Physics Agent</h3><p id="physics"></p></div>
+                    <div class="spiritual"><h3>✨ Spiritual Agent</h3><p id="spiritual"></p></div>
+                </div>
+                <div class="simulation">
+                    <h3>🌠 Energy Flow Simulation</h3>
+                    <canvas id="flow-canvas" width="800" height="400"></canvas>
+                    <div id="mapping">
+                        <h4>Dimension Mapping</h4>
+                        <p id="dim-from"></p>
+                        <p id="dim-to"></p>
+                        <p id="dim-path"></p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
